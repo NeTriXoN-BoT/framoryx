@@ -95,7 +95,7 @@ RNNoise is prepared automatically from the official compatible release, with int
 
 Known anti-cheat indicators prevent game-layer/hook use and prefer external monitoring. A clear scan or allow-list entry is not game approval. In-game methods require opt-in, and process blocks take priority. Restart the game to remove previously loaded code fully. Framoryx does not change security settings or restore quarantined components. See [compatibility notes](docs/COMPATIBILITY.md).
 
-## Build, verify and contribute
+## Build and verify
 
 ```sh
 cmake -S . -B build/desktop -DFRAMORYX_BUILD_DESKTOP=ON -DCMAKE_BUILD_TYPE=Release
@@ -106,7 +106,5 @@ ctest --test-dir build/desktop -C Release --output-on-failure
 The shared desktop requires Qt 6.8.3 and a C++20 compiler. Windows also uses the separately built monitoring engine. Linux packages include the pinned game runtime. See [building and testing](docs/BUILDING.md), [runtime sources and licenses](docs/RUNTIME-SOURCES.md) and [release notes](docs/releases/v0.3.1.md).
 
 Isolated runners exercise actual Windows DX11/DX12 scenes, Linux OpenGL/Vulkan scenes, capture, live limits, process blocks, reversible window changes, synthetic microphone processing, fast slider input, scaling and deployed packages. These checks do not certify every commercial game, GPU or physical microphone. [Feature coverage](docs/FEATURE-CHECKS.md), [validation](docs/VALIDATION.md) and the [audit record](docs/AUDIT.md) describe the scope.
-
-Please use the [bug-report template](.github/ISSUE_TEMPLATE/bug.yml) or [game-compatibility template](.github/ISSUE_TEMPLATE/game.yml) for reproducible reports. Include only relevant, sanitized diagnostics.
 
 Original project code is [MIT licensed](LICENSE). Third-party components retain their own licenses; see [notices](THIRD-PARTY-NOTICES.txt).
